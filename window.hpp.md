@@ -16,13 +16,18 @@ This page describes the Window class defined in `window.hpp`.
 
 The Window class is a quick and simple way to create an SDL_Window. Usually the window is the first thing your application creates, as it allows you to draw things to the screen.
 
+---
+
 ### Fields
+
 #### Table of contents
 - [static const int DEFAULT_WIDTH](#default_width--int)
 - [static const int DEFAULT_HEIGHT](#default_height--int)
 - [static const int DEFAULT_INIT_FLAGS](#default_init_flags--int)
 - [std::unique_ptr\<Renderer\> renderer](#renderer--unique_ptrrenderer)
 - [std::unique_ptr\<GLContext\> context](#context--unique_ptrglcontext)
+
+---
 
 #### DEFAULT_WIDTH : int
 
@@ -32,6 +37,8 @@ The Window class is a quick and simple way to create an SDL_Window. Usually the 
 
 **Initial value:** 800
 
+---
+
 #### DEFAULT_HEIGHT : int
 
 **Access:** public
@@ -39,6 +46,8 @@ The Window class is a quick and simple way to create an SDL_Window. Usually the 
 **Modifiers:** `static const`
 
 **Initial value:** 600
+
+---
 
 #### DEFAULT_INIT_FLAGS : int
 
@@ -48,6 +57,8 @@ The Window class is a quick and simple way to create an SDL_Window. Usually the 
 
 **Initial value:** 0
 
+---
+
 #### renderer : unique_ptr\<Renderer\>
 
 **Access:** public
@@ -56,6 +67,8 @@ The Window class is a quick and simple way to create an SDL_Window. Usually the 
 
 **Initial value:** nullptr
 
+---
+
 #### context : unique_ptr\<GLContext\>
 
 **Access:** public
@@ -63,6 +76,8 @@ The Window class is a quick and simple way to create an SDL_Window. Usually the 
 **Modifiers:** none
 
 **Initial value:** nullptr
+
+---
 
 ### Methods
 
