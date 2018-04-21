@@ -30,8 +30,8 @@ TODO
 - [static const int DEFAULT_WIDTH](#default_width--int)
 - [static const int DEFAULT_HEIGHT](#default_height--int)
 - [static const int DEFAULT_INIT_FLAGS](#default_init_flags--int)
-- [std::unique_ptr\<Renderer\> renderer](#renderer--unique_ptrrenderer)
-- [std::unique_ptr\<GLContext\> context](#context--unique_ptrglcontext)
+- [std::unique_ptr\<Renderer\> renderer](#renderer--stdunique_ptrrenderer)
+- [std::unique_ptr\<GLContext\> context](#context--stdunique_ptrglcontext)
 
 ---
 
