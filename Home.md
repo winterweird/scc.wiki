@@ -26,7 +26,7 @@ int main() {
     // any rate, this compiles.
     SDL::Window window("Hello world");
     window.makeRenderer(); // create the renderer
-    SDL::Renderer renderer = window.renderer.get();
+    SDL::Renderer* renderer = window.renderer.get();
 
     // loop variables
     bool running = true;
@@ -41,10 +41,12 @@ int main() {
         }
 
         // display a white background
-        renderer.setDrawColor(0xff, 0xff, 0xff);
-        renderer.clear();
-        renderer.present();
+        renderer->setDrawColor(0xff, 0xff, 0xff);
+        renderer->clear();
+        renderer->present();
     }
+    delete renderer; // destroy renderer
+    // window should be automatically destroyed once it's outscoped
 }
 ```
 ### Compilation
