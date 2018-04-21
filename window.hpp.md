@@ -6,7 +6,7 @@ This page describes the Window class defined in `window.hpp`.
 
 - [class Window](#class-window)
   - [Description](#description)
-  - [Constructors](#constructor)
+  - [Constructors](#constructors)
   - [Fields](#fields)
   - [Methods](#methods)
 
