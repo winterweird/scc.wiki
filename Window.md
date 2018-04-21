@@ -1,4 +1,4 @@
-# window.hpp
+# Window
 
 This page describes the Window class defined in `window.hpp`.
 
