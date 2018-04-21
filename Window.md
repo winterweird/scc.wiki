@@ -65,7 +65,7 @@ TODO
 
 ---
 
-#### renderer : unique_ptr\<Renderer\>
+#### renderer : [std::unique_ptr](http://en.cppreference.com/w/cpp/memory/unique_ptr)\<[Renderer](Renderer)\>
 
 **Access:** public
 
@@ -75,7 +75,7 @@ TODO
 
 ---
 
-#### context : unique_ptr\<GLContext\>
+#### context : [std::unique_ptr](http://en.cppreference.com/w/cpp/memory/unique_ptr)\<[GLContext](GLContext)\>
 
 **Access:** public
 
