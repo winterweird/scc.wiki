@@ -2,7 +2,7 @@
 
 This page describes the Window class defined in `window.hpp`.
 
-## Table of contents:
+# Table of contents:
 
 - [class Window](#class-window)
   - [Description](#description)
@@ -10,23 +10,19 @@ This page describes the Window class defined in `window.hpp`.
   - [Fields](#fields)
   - [Methods](#methods)
 
-## class Window
+# class Window
 
-### Description
+## Description
 
 The Window class is a quick and simple way to create an SDL_Window. Usually the window is the first thing your application creates, as it allows you to draw things to the screen.
 
----
-
-### Constructors
+## Constructors
 
 TODO
 
----
+## Fields
 
-### Fields
-
-#### Table of contents
+### Table of contents
 - [static const int DEFAULT_WIDTH](#default_width--int)
 - [static const int DEFAULT_HEIGHT](#default_height--int)
 - [static const int DEFAULT_INIT_FLAGS](#default_init_flags--int)
@@ -35,7 +31,7 @@ TODO
 
 ---
 
-#### DEFAULT_WIDTH : int
+### DEFAULT_WIDTH : int
 
 **Access:** public
 
@@ -45,7 +41,7 @@ TODO
 
 ---
 
-#### DEFAULT_HEIGHT : int
+### DEFAULT_HEIGHT : int
 
 **Access:** public
 
@@ -55,7 +51,7 @@ TODO
 
 ---
 
-#### DEFAULT_INIT_FLAGS : int
+### DEFAULT_INIT_FLAGS : int
 
 **Access:** public
 
@@ -65,7 +61,7 @@ TODO
 
 ---
 
-#### renderer : [std::unique_ptr](http://en.cppreference.com/w/cpp/memory/unique_ptr)\<[Renderer](Renderer)\>
+### renderer : [std::unique_ptr](http://en.cppreference.com/w/cpp/memory/unique_ptr)\<[Renderer](Renderer)\>
 
 **Access:** public
 
@@ -75,7 +71,7 @@ TODO
 
 ---
 
-#### context : [std::unique_ptr](http://en.cppreference.com/w/cpp/memory/unique_ptr)\<[GLContext](GLContext)\>
+### context : [std::unique_ptr](http://en.cppreference.com/w/cpp/memory/unique_ptr)\<[GLContext](GLContext)\>
 
 **Access:** public
 
@@ -85,6 +81,6 @@ TODO
 
 ---
 
-### Methods
+## Methods
 
 TODO
