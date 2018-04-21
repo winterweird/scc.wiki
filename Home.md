@@ -1,5 +1,7 @@
 Welcome to the scc wiki! This is a fork of [mcmfb/scc](https://github.com/mcmfb/scc).
 
+Update: Not working since of commit c1dddf4, because of changes made to makeRenderer (now returns void instead of Renderer). Will update as soon as I figure out how the new API works.
+
 # What is this thing?
 
 This is an endeavor to modernize the C-compatible SDL API and introduce C++ classes, and a couple other useful C++ features.
