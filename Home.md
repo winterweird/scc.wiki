@@ -1,7 +1,5 @@
 Welcome to the scc wiki! This is a fork of [mcmfb/scc](https://github.com/mcmfb/scc).
 
-Update: Not working since of commit c1dddf4, because of changes made to makeRenderer (now returns void instead of Renderer). Will update as soon as I figure out how the new API works.
-
 # What is this thing?
 
 This is an endeavor to modernize the C-compatible SDL API and introduce C++ classes, and a couple other useful C++ features.
@@ -27,7 +25,8 @@ int main() {
     // I found that I didn't need to call SDL_Init, but maybe it's better to. At
     // any rate, this compiles.
     SDL::Window window("Hello world");
-    SDL::Renderer renderer = window.makeRenderer();
+    window.makeRenderer(); // create the renderer
+    SDL::Renderer renderer = window.renderer.get();
 
     // loop variables
     bool running = true;
