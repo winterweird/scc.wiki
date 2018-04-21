@@ -18,11 +18,11 @@ The Window class is a quick and simple way to create an SDL_Window. Usually the 
 
 ### Fields
 #### Table of contents
-- static const int DEFAULT_WIDTH
-- static const int DEFAULT_HEIGHT
-- static const int DEFAULT_INIT_FLAGS
-- std::unique_ptr\<Renderer\> renderer
-- std::unique_ptr\<GLContext\> context
+- [static const int DEFAULT_WIDTH](default_width--int)
+- [static const int DEFAULT_HEIGHT](default_height--int)
+- [static const int DEFAULT_INIT_FLAGS](default_init_flags--int)
+- [std::unique_ptr\<Renderer\> renderer](renderer--unique_ptrrenderer)
+- [std::unique_ptr\<GLContext\> context](context--unique_ptrglcontext)
 
 #### DEFAULT_WIDTH : int
 
