@@ -45,8 +45,6 @@ int main() {
         renderer->clear();
         renderer->present();
     }
-    delete renderer; // destroy renderer
-    // window should be automatically destroyed once it's outscoped
 }
 ```
 ### Compilation
